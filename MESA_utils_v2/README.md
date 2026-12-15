@@ -243,6 +243,9 @@ The earlier implementation is retained for reproducibility. The common inlist or
 
 ## Author and scientific context
 
-Maxime Wavasseur — developed in the context of research on mass transfer in interacting binaries and luminous red novae.
+Maxime Wavasseur — This code has been developed in the context of research on mass transfer in interacting binaries and luminous red novae.
 
-MESA is a separate scientific software project; cite the appropriate MESA code papers and the relevant scientific publication when using these utilities in research.
+## Acknowledgements
+
+This README was drafted with the assistance of OpenAI's ChatGPT,based on the original source code and technical information provided by the author. The scientific methodology, software
+design and implementation are the author's own contributions.
